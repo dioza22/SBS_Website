@@ -43,7 +43,7 @@ SiramineBusinessServices/
 
 **Before going live:** update the domain used in `index.html` (canonical, `og:url`,
 `og:image`, JSON-LD `@id`/`url`), `robots.txt` and `sitemap.xml` — they currently point to
-`https://www.siraminebusiness.com/`.
+`https://siraminebusiness.com/`.
 
 ## Running locally
 
