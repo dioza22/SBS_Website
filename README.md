@@ -25,8 +25,8 @@ SiramineBusinessServices/
 2. **About** — company story + 6 core values
 3. **Services** — the 8 business lines (general trade, import/export,
    professional services, road transport & logistics transit, logistics solutions,
-   investment partnership, hospitality/restauration, chauffeur-driven car rental)
-4. **Fleet** — the 3 vehicles available for chauffeur-driven hire in Dakar (Kia Stonic,
+   investment partnership, hospitality/restauration, car rental with or without a driver)
+4. **Fleet** — the 3 vehicles available to rent with or without a driver in Dakar (Kia Stonic,
    Kia K7 Hybride, Kia K7 Essence), with photos, specs and a booking CTA
 5. **Products** — JaaykatBi (AI WhatsApp business assistant, in development) as the
    flagship tech product, plus a "coming soon" placeholder for future solutions

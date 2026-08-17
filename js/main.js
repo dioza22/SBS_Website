@@ -4,7 +4,7 @@
   var translations = {
     fr: {
       meta_title: "Siramine Business Services (S.B.S.) — Commerce, Transport & Investissement à Dakar",
-      meta_desc: "Siramine Business Services (S.B.S.) — commerce général, import/export, transport routier, logistique, location de véhicules avec chauffeur, partenariat d'investissement et restauration. Basée à Dakar, Sénégal.",
+      meta_desc: "Siramine Business Services (S.B.S.) — commerce général, import/export, transport routier, logistique, location de véhicules avec ou sans chauffeur, partenariat d'investissement et restauration. Basée à Dakar, Sénégal.",
       skip_link: "Aller au contenu",
       nav_about: "À propos",
       nav_services: "Services",
@@ -61,12 +61,12 @@
       s6_desc: "Structuration de partenariats et mise en relation pour projets d'investissement.",
       s7_title: "Restauration",
       s7_desc: "Services de restauration pensés pour la qualité et l'hospitalité sénégalaise.",
-      s8_title: "Location de Véhicules avec Chauffeur",
-      s8_desc: "Berlines et crossover avec chauffeur pour vos déplacements d'affaires à Dakar — flotte Kia entretenue, disponible sur demande.",
+      s8_title: "Location de Véhicules avec ou sans Chauffeur",
+      s8_desc: "Berlines et crossover avec ou sans chauffeur pour vos déplacements à Dakar — flotte Kia entretenue, disponible sur demande.",
 
       fleet_kicker: "Notre flotte",
-      fleet_title: "Location de véhicules avec chauffeur",
-      fleet_subtitle: "Trois véhicules disponibles à la location avec chauffeur à Dakar — une berline hybride, une berline essence full-option et un crossover compact. Tarifs sur demande.",
+      fleet_title: "Location de véhicules avec ou sans chauffeur",
+      fleet_subtitle: "Trois véhicules disponibles à la location avec ou sans chauffeur à Dakar — une berline hybride, une berline essence full-option et un crossover compact. Tarifs sur demande.",
       fleet_available: "Disponible",
       fleet_cta: "Réserver",
       fleet_note: "Tarifs sur demande · Réservation par téléphone au +221 78 529 50 34",
@@ -81,7 +81,7 @@
       fleet1_gearbox: "Automatique · 7 DCT",
       fleet1_tag1: "Faible consommation",
       fleet1_tag2: "Traction (FWD)",
-      fleet_stonic_alt: "Kia Stonic 2018, crossover gris disponible à la location avec chauffeur à Dakar",
+      fleet_stonic_alt: "Kia Stonic 2018, crossover gris disponible à la location avec ou sans chauffeur à Dakar",
 
       fleet2_category: "Berline Executive",
       fleet2_meta: "2017 · Hybride essence-électrique · Boîte automatique",
@@ -91,7 +91,7 @@
       fleet2_tag1: "Sièges cuir",
       fleet2_tag2: "Silence à bord",
       fleet2_tag3: "Mémoire de position",
-      fleet_hybride_alt: "Kia K7 Hybride noire, berline executive disponible à la location avec chauffeur à Dakar",
+      fleet_hybride_alt: "Kia K7 Hybride noire, berline executive disponible à la location avec ou sans chauffeur à Dakar",
 
       fleet3_category: "Berline Full Option",
       fleet3_meta: "2017 · Essence · Boîte automatique · Full option",
@@ -100,7 +100,7 @@
       fleet3_tag1: "Full option",
       fleet3_tag2: "Toit ouvrant",
       fleet3_tag3: "Design executive",
-      fleet_essence_alt: "Kia K7 Essence noire, berline full option disponible à la location avec chauffeur à Dakar",
+      fleet_essence_alt: "Kia K7 Essence noire, berline full option disponible à la location avec ou sans chauffeur à Dakar",
 
       products_kicker: "Innovation",
       products_title: "Produits & solutions que nous construisons",
@@ -138,14 +138,14 @@
       form_message: "Votre message",
       form_submit: "Envoyer le message",
 
-      footer_blurb: "Commerce général, import/export, prestations de services & solutions numériques, transport, logistique, location de véhicules avec chauffeur, investissement & restauration — au service des entreprises et particuliers depuis Dakar.",
+      footer_blurb: "Commerce général, import/export, prestations de services & solutions numériques, transport, logistique, location de véhicules avec ou sans chauffeur, investissement & restauration — au service des entreprises et particuliers depuis Dakar.",
       footer_rights: "© 2026 Siramine Business Services. Tous droits réservés.",
       footer_made: "Fait avec ❤️ à Dakar 🇸🇳"
     },
 
     en: {
       meta_title: "Siramine Business Services (S.B.S.) — Trade, Transport & Investment in Dakar",
-      meta_desc: "Siramine Business Services (S.B.S.) — general trade, import/export, road transport, logistics, chauffeur-driven car rental, investment partnership and hospitality. Based in Dakar, Senegal.",
+      meta_desc: "Siramine Business Services (S.B.S.) — general trade, import/export, road transport, logistics, car rental with or without a driver, investment partnership and hospitality. Based in Dakar, Senegal.",
       skip_link: "Skip to content",
       nav_about: "About",
       nav_services: "Services",
@@ -202,12 +202,12 @@
       s6_desc: "Structuring partnerships and connections for investment projects.",
       s7_title: "Hospitality & Catering",
       s7_desc: "Catering and hospitality services rooted in Senegalese quality and warmth.",
-      s8_title: "Chauffeur-Driven Car Rental",
-      s8_desc: "Sedans and a crossover with driver for your business travel in Dakar — a maintained Kia fleet, available on request.",
+      s8_title: "Car Rental — With or Without a Driver",
+      s8_desc: "Sedans and a crossover, with or without a driver, for your travel in Dakar — a maintained Kia fleet, available on request.",
 
       fleet_kicker: "Our fleet",
-      fleet_title: "Chauffeur-driven car rental",
-      fleet_subtitle: "Three vehicles available for chauffeur-driven hire in Dakar — a hybrid sedan, a fully-equipped petrol sedan, and a compact crossover. Rates on request.",
+      fleet_title: "Car rental, with or without a driver",
+      fleet_subtitle: "Three vehicles available to rent, with or without a driver, in Dakar — a hybrid sedan, a fully-equipped petrol sedan, and a compact crossover. Rates on request.",
       fleet_available: "Available",
       fleet_cta: "Book now",
       fleet_note: "Rates on request · Book by phone at +221 78 529 50 34",
@@ -222,7 +222,7 @@
       fleet1_gearbox: "Automatic · 7-speed DCT",
       fleet1_tag1: "Low fuel consumption",
       fleet1_tag2: "Front-wheel drive",
-      fleet_stonic_alt: "2018 Kia Stonic, grey crossover available for chauffeur-driven hire in Dakar",
+      fleet_stonic_alt: "2018 Kia Stonic, grey crossover available to rent, with or without a driver, in Dakar",
 
       fleet2_category: "Executive Sedan",
       fleet2_meta: "2017 · Petrol-electric hybrid · Automatic",
@@ -232,7 +232,7 @@
       fleet2_tag1: "Leather seats",
       fleet2_tag2: "Quiet cabin",
       fleet2_tag3: "Seat memory",
-      fleet_hybride_alt: "Kia K7 Hybrid, black executive sedan available for chauffeur-driven hire in Dakar",
+      fleet_hybride_alt: "Kia K7 Hybrid, black executive sedan available to rent, with or without a driver, in Dakar",
 
       fleet3_category: "Fully-Equipped Sedan",
       fleet3_meta: "2017 · Petrol · Automatic · Full option",
@@ -241,7 +241,7 @@
       fleet3_tag1: "Fully equipped",
       fleet3_tag2: "Sunroof",
       fleet3_tag3: "Executive design",
-      fleet_essence_alt: "Kia K7 Essence, black fully-equipped sedan available for chauffeur-driven hire in Dakar",
+      fleet_essence_alt: "Kia K7 Essence, black fully-equipped sedan available to rent, with or without a driver, in Dakar",
 
       products_kicker: "Innovation",
       products_title: "Products & solutions we're building",
@@ -279,7 +279,7 @@
       form_message: "Your message",
       form_submit: "Send message",
 
-      footer_blurb: "General trade, import/export, professional services & digital solutions, transport, logistics, chauffeur-driven car rental, investment & hospitality — serving businesses and individuals from Dakar.",
+      footer_blurb: "General trade, import/export, professional services & digital solutions, transport, logistics, car rental with or without a driver, investment & hospitality — serving businesses and individuals from Dakar.",
       footer_rights: "© 2026 Siramine Business Services. All rights reserved.",
       footer_made: "Made with ❤️ in Dakar 🇸🇳"
     }
