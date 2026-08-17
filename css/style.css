@@ -319,6 +319,93 @@ a { color: inherit; text-decoration: none; }
 .service-card h3 { font-size: 1.1rem; margin-bottom: 10px; }
 .service-card p { color: var(--text-muted); font-size: 0.92rem; }
 
+/* ---------- Fleet ---------- */
+.fleet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 26px;
+}
+.fleet-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.fleet-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+
+.fleet-media { position: relative; aspect-ratio: 4 / 3; background: var(--cream-dark); }
+.fleet-media img { width: 100%; height: 100%; object-fit: cover; }
+.fleet-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: #7fd196;
+  color: #0e3d22;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+}
+
+.fleet-body { padding: 26px 24px 28px; display: flex; flex-direction: column; flex: 1; }
+.fleet-category {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--gold);
+  font-weight: 700;
+}
+.fleet-body h3 { font-size: 1.35rem; margin: 8px 0 4px; }
+.fleet-meta { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; }
+.fleet-desc { color: var(--text-muted); font-size: 0.92rem; margin-bottom: 18px; }
+
+.fleet-specs {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+}
+.fleet-specs li { background: var(--cream); padding: 10px 12px; }
+.fleet-specs li span:first-child {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-bottom: 3px;
+}
+
+.fleet-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.fleet-tags span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  background: var(--cream-dark);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+.fleet-cta { margin-top: auto; align-self: flex-start; }
+
+.fleet-note {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
 /* ---------- Products ---------- */
 .products-grid {
   display: grid;

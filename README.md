@@ -11,7 +11,11 @@ SiramineBusinessServices/
 ├── js/main.js            # FR/EN language toggle, mobile nav
 ├── assets/
 │   ├── logo-mark.svg     # Compact "SBS" emblem (header/footer/favicon)
-│   └── logo-full.svg     # Full lockup, recreated from the provided logo
+│   ├── logo-full.svg     # Full lockup, recreated from the provided logo
+│   ├── og-image.png      # 1200×630 Open Graph / social share image
+│   └── fleet/             # Fleet photos (.jpg + .webp) for the Fleet section
+├── robots.txt            # Crawler directives, points to sitemap.xml
+├── sitemap.xml            # XML sitemap for search engines
 └── README.md
 ```
 
@@ -19,13 +23,27 @@ SiramineBusinessServices/
 
 1. **Hero** — value proposition, CTAs, key stats
 2. **About** — company story + 6 core values
-3. **Services** — the 7 registered business lines (general trade, import/export,
+3. **Services** — the 8 business lines (general trade, import/export,
    professional services, road transport & logistics transit, logistics solutions,
-   investment partnership, hospitality/restauration)
-4. **Products** — JaaykatBi (AI WhatsApp business assistant, in development) as the
+   investment partnership, hospitality/restauration, chauffeur-driven car rental)
+4. **Fleet** — the 3 vehicles available for chauffeur-driven hire in Dakar (Kia Stonic,
+   Kia K7 Hybride, Kia K7 Essence), with photos, specs and a booking CTA
+5. **Products** — JaaykatBi (AI WhatsApp business assistant, in development) as the
    flagship tech product, plus a "coming soon" placeholder for future solutions
-5. **Registration** — NINEA / RCCM / legal form, for trust & transparency
-6. **Contact** — address, phone, email, and a contact form (mailto-based)
+6. **Registration** — NINEA / RCCM / legal form, for trust & transparency
+7. **Contact** — address, phone, email, and a contact form (mailto-based)
+
+## SEO
+
+- `<title>` / meta description are kept in sync with the FR/EN toggle via `js/main.js`
+- Canonical URL, Open Graph and Twitter Card tags in `index.html` `<head>`
+- `LocalBusiness` + `Service` JSON-LD structured data (business lines and fleet vehicles)
+- `robots.txt` and `sitemap.xml` at the site root
+- Descriptive, translated `alt` text on all fleet photos (`data-i18n-alt` in `js/main.js`)
+
+**Before going live:** update the domain used in `index.html` (canonical, `og:url`,
+`og:image`, JSON-LD `@id`/`url`), `robots.txt` and `sitemap.xml` — they currently point to
+`https://www.siraminebusiness.com/`.
 
 ## Running locally
 
