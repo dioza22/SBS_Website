@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560">
+  <rect width="1200" height="560" fill="#0B1F3F"/>
+  <path d="M255 175 L195 280 L255 385" fill="none" stroke="#C9A66B" stroke-width="3"/>
+  <path d="M945 175 L1005 280 L945 385" fill="none" stroke="#C9A66B" stroke-width="3"/>
+  <text x="600" y="300" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="140" font-weight="700" fill="#D4B978" letter-spacing="10">S.B.S.</text>
+  <line x1="330" y1="330" x2="490" y2="330" stroke="#8C99AE" stroke-width="1.5"/>
+  <line x1="710" y1="330" x2="870" y2="330" stroke="#8C99AE" stroke-width="1.5"/>
+  <text x="600" y="352" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="34" font-weight="600" fill="#EDE6D6" letter-spacing="6">SIRAMINE &#183; BUSINESS &#183; SERVICES</text>
+  <text x="600" y="420" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="24" font-weight="500" fill="#9AA6BA" letter-spacing="5">TRANSPORT &#183; LOGISTICS &#183; TRADE &#183; HOSPITALITY</text>
+</svg>
