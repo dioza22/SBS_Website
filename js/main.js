@@ -29,7 +29,6 @@
       about_title: "Une entreprise sénégalaise, bâtie sur la confiance",
       about_body_1: "Fondée par Mamadou Sadio et immatriculée à Dakar, Siramine Business Services (S.B.S.) est née d'une conviction simple : le commerce, la logistique et l'investissement méritent des partenaires fiables, réactifs et proches du terrain.",
       about_body_2: "Du commerce général à l'import-export, en passant par le transport routier, la logistique transit et la restauration, nous construisons une offre intégrée pour accompagner nos clients à chaque étape de leur activité — et nous investissons déjà dans les solutions technologiques de demain.",
-      about_founder_label: "Gérant",
 
       value1_title: "Intégrité",
       value1_desc: "Des engagements tenus et une gestion transparente, à chaque transaction.",
@@ -170,7 +169,6 @@
       about_title: "A Senegalese company, built on trust",
       about_body_1: "Founded by Mamadou Sadio and registered in Dakar, Siramine Business Services (S.B.S.) was built on a simple conviction: trade, logistics and investment deserve partners who are reliable, responsive, and close to the ground.",
       about_body_2: "From general trade to import-export, road transport, logistics transit and hospitality, we're building an integrated offer to support our clients at every stage of their business — and we're already investing in tomorrow's technology solutions.",
-      about_founder_label: "Managing Director",
 
       value1_title: "Integrity",
       value1_desc: "Commitments kept and transparent management, in every transaction.",

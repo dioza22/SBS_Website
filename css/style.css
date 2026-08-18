@@ -255,29 +255,6 @@ a { color: inherit; text-decoration: none; }
 }
 .about-text h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 20px; }
 .about-text p { color: var(--text-muted); margin-bottom: 16px; font-size: 1.02rem; }
-.about-founder {
-  margin-top: 28px;
-  display: inline-flex;
-  flex-direction: column;
-  padding: 16px 22px;
-  border-left: 3px solid var(--gold);
-  background: var(--white);
-  border-radius: 0 10px 10px 0;
-  box-shadow: var(--shadow);
-}
-.founder-label {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--gold);
-  font-weight: 700;
-}
-.founder-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.1rem;
-  color: var(--navy);
-  margin-top: 4px;
-}
 
 .values-grid {
   display: grid;
