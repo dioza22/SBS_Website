@@ -38,13 +38,17 @@ active card is full size; the others are slightly smaller and dimmed. If a photo
 missing, the card falls back to an emerald panel with the SBS monogram instead of a
 broken image.
 
-**Adding the 4th vehicle:** in `index.html`, find the block marked `Vehicle 4 — TO COMPLETE`.
+Four vehicles are live: Kia Stonic, Kia K7 Hybride, Kia K7 Essence (self-drive or with
+driver), and a Hyundai Grand Starex 12-seat van (chauffeur only, no self-drive).
+
+**Adding a 5th vehicle:** duplicate one of the four `<article class="car-card">` blocks
+in `index.html`.
 1. Put the photo in `assets/fleet/` (4:3 landscape, ~1600px wide) and set the `src` and `alt`.
 2. Replace the name, category, line, description, specs and chips.
-3. Remove the `car-card--soon` class, set the badge to `data-i18n="fleet_available"`, and
-   use the gold "Réserver sur WhatsApp" button like the other cards.
-4. Update the `car4_*` texts in both `fr` and `en` in `js/main.js`, or remove those
-   `data-i18n` attributes.
+3. If the vehicle isn't available yet, add the `car-card--soon` class and set the badge to
+   `data-i18n="fleet_soon"` with an outline "Être informé" button (`fleet_notify`);
+   otherwise use the gold "Réserver sur WhatsApp" button (`fleet_book`) like the others.
+4. Add the new `car5_*` texts in both `fr` and `en` in `js/main.js`.
 
 ## SEO
 
