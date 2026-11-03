@@ -90,4 +90,4 @@ or Cloudflare Pages.
   edit both `fr` and `en` blocks to keep languages in sync
 - **Logo**: `assets/brand/*.svg` — regenerate from the brand guide if the identity changes,
   never hand-edit colors/proportions directly (see "Never" rules in the brand guide)
-- **Contact email**: currently set to `mamadou.sadio@outlook.com`
+- **Contact email**: currently set to `contact@siraminebusiness.com`
