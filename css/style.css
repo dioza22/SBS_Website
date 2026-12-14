@@ -3,20 +3,38 @@
    ============================================ */
 
 :root {
-  --navy: #0b1f3f;
-  --navy-light: #14294d;
-  --navy-lighter: #1c3358;
-  --gold: #c9a66b;
-  --gold-light: #e4c989;
-  --cream: #f8f5ef;
-  --cream-dark: #efe9dc;
-  --text-dark: #1a1c22;
-  --text-muted: #5a5f6a;
+  /* SBS official brand tokens (SBS Brand Kit, guidelines v1.0, Sept. 2026) */
+  --emeraude: #0E3B2E;
+  --emeraude-clair: #1B5A45;
+  --emeraude-nuit: #14463A;
+  --brume: #DCE8E2;
+  --or: #C39A45;
+  --or-clair: #D4AE5E;
+  --or-fonce: #7E5F22;
+  --onyx: #121417;
+  --ivoire: #F6F3EA;
+  --ardoise: #5A5F57;
+  --line: #E2DCCB;
+  --line-strong: #8A8676;
+  --font-display: "Sora", "Helvetica Neue", Arial, sans-serif;
+  --font-sans: "Manrope", "Helvetica Neue", Arial, sans-serif;
+
+  /* Legacy names kept so existing rules map onto the brand palette */
+  --navy: var(--emeraude);
+  --navy-light: var(--emeraude-nuit);
+  --navy-lighter: var(--emeraude-clair);
+  --gold: var(--or);
+  --gold-light: var(--or-clair);
+  --cream: var(--ivoire);
+  --cream-dark: var(--brume);
+  --text-dark: var(--onyx);
+  --text-muted: var(--ardoise);
   --white: #ffffff;
-  --border: #e5e1d6;
-  --radius: 14px;
-  --shadow: 0 10px 30px rgba(11, 31, 63, 0.08);
-  --shadow-lg: 0 20px 50px rgba(11, 31, 63, 0.16);
+  --border: var(--line);
+  --radius: 6px;
+  --radius-sm: 4px;
+  --shadow: 0 1px 2px rgba(14,59,46,.12), 0 6px 18px rgba(14,59,46,.10);
+  --shadow-lg: 0 1px 2px rgba(14,59,46,.12), 0 6px 18px rgba(14,59,46,.10);
   --max-width: 1180px;
 }
 
@@ -25,7 +43,7 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: var(--font-sans);
   color: var(--text-dark);
   background: var(--cream);
   line-height: 1.6;
@@ -34,7 +52,8 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
   color: var(--navy);
   line-height: 1.2;
 }
@@ -65,15 +84,15 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: 3px;
   font-size: 0.78rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--or-fonce);
   margin-bottom: 10px;
 }
 
 .btn {
   display: inline-block;
   padding: 13px 28px;
-  border-radius: 999px;
-  font-weight: 600;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
   font-size: 0.95rem;
   border: 2px solid transparent;
   cursor: pointer;
@@ -81,11 +100,14 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover { transform: translateY(-2px); }
 .btn-gold {
-  background: linear-gradient(135deg, var(--gold-light), var(--gold));
-  color: var(--navy);
-  box-shadow: 0 8px 20px rgba(201, 166, 107, 0.35);
+  background: var(--ivoire);
+  color: var(--emeraude);
+  box-shadow: none;
 }
-.btn-gold:hover { box-shadow: 0 12px 26px rgba(201, 166, 107, 0.5); }
+.btn-gold:hover { background: var(--white); }
+.contact-form .btn-gold { background: var(--emeraude); color: var(--ivoire); }
+.contact-form .btn-gold:hover { background: var(--emeraude-clair); }
+.btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--or-clair); outline-offset: 2px; }
 .btn-outline {
   border-color: rgba(255,255,255,0.5);
   color: var(--white);
@@ -98,9 +120,9 @@ a { color: inherit; text-decoration: none; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(11, 31, 63, 0.96);
+  background: rgba(14, 59, 46, 0.96);
   backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(201, 166, 107, 0.25);
+  border-bottom: 1px solid rgba(195, 154, 69, 0.25);
 }
 .header-inner {
   display: flex;
@@ -115,10 +137,11 @@ a { color: inherit; text-decoration: none; }
   align-items: center;
   gap: 12px;
 }
-.brand-mark { width: 40px; height: 40px; border-radius: 8px; }
+.brand-lockup { height: 40px; width: auto; }
+.brand-mark { width: 40px; height: 40px; border-radius: 6px; }
 .brand-text {
   color: var(--white);
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   font-size: 1.05rem;
   letter-spacing: 0.3px;
 }
@@ -179,7 +202,7 @@ a { color: inherit; text-decoration: none; }
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  background: radial-gradient(ellipse at top right, var(--navy-lighter), var(--navy) 60%);
+  background: var(--emeraude);
   color: var(--white);
   padding: 100px 0 80px;
   overflow: hidden;
@@ -191,12 +214,13 @@ a { color: inherit; text-decoration: none; }
   width: 480px;
   height: 480px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(201,166,107,0.25), transparent 70%);
+  display: none;
   pointer-events: none;
 }
 .hero-inner { position: relative; max-width: 780px; }
+.hero .kicker { color: var(--or); letter-spacing: 0.14em; }
 .hero h1 {
-  color: var(--white);
+  color: var(--ivoire);
   font-size: clamp(2.1rem, 4.5vw, 3.4rem);
   margin-bottom: 22px;
   font-weight: 700;
@@ -218,7 +242,7 @@ a { color: inherit; text-decoration: none; }
 }
 .stat { display: flex; flex-direction: column; }
 .stat-num {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   font-size: 2rem;
   color: var(--gold-light);
   font-weight: 700;
@@ -262,18 +286,18 @@ a { color: inherit; text-decoration: none; }
   padding: 16px 22px;
   border-left: 3px solid var(--gold);
   background: var(--white);
-  border-radius: 0 10px 10px 0;
+  border-radius: 0 var(--radius) var(--radius) 0;
   box-shadow: var(--shadow);
 }
 .founder-label {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--gold);
+  color: var(--or-fonce);
   font-weight: 700;
 }
 .founder-name {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   font-size: 1.1rem;
   color: var(--navy);
   margin-top: 4px;
@@ -289,7 +313,7 @@ a { color: inherit; text-decoration: none; }
   border-radius: var(--radius);
   padding: 22px 20px;
   box-shadow: var(--shadow);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
 }
 .value-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 .value-icon { color: var(--gold); font-size: 1.1rem; }
@@ -335,7 +359,7 @@ a { color: inherit; text-decoration: none; }
   flex-direction: column;
 }
 .product-card.featured {
-  background: linear-gradient(160deg, var(--navy), var(--navy-lighter));
+  background: var(--emeraude);
   color: var(--white);
   box-shadow: var(--shadow-lg);
 }
@@ -356,12 +380,12 @@ a { color: inherit; text-decoration: none; }
   border-radius: 999px;
 }
 .badge-dev { background: var(--gold-light); color: var(--navy); }
-.badge-live { background: #7fd196; color: #0e3d22; }
+.badge-live { background: #DCEFE4; color: #1F6E45; }
 .badge-soon { background: var(--cream-dark); color: var(--text-muted); }
 
 .product-tagline {
   font-style: italic;
-  color: var(--gold);
+  color: var(--or-fonce);
   margin-bottom: 14px;
   font-size: 0.98rem;
 }
@@ -379,7 +403,7 @@ a { color: inherit; text-decoration: none; }
   content: "✓";
   position: absolute;
   left: 0;
-  color: var(--gold);
+  color: var(--or-fonce);
   font-weight: 700;
 }
 
@@ -424,17 +448,18 @@ a { color: inherit; text-decoration: none; }
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--gold);
+  color: var(--or-fonce);
   font-weight: 700;
 }
 .reg-value {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   color: var(--navy);
   font-size: 1.05rem;
 }
 
 /* ---------- Contact ---------- */
 .contact-section { background: var(--navy); color: var(--white); }
+.contact-section .kicker { color: var(--or); }
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1.1fr;
@@ -490,7 +515,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: #081527;
+  background: #0A1F19;
   color: rgba(255,255,255,0.6);
   padding: 44px 0;
   text-align: center;
@@ -501,11 +526,11 @@ a { color: inherit; text-decoration: none; }
   justify-content: center;
   gap: 10px;
   color: var(--white);
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   margin-bottom: 14px;
   font-size: 1.05rem;
 }
-.footer-brand .brand-mark { width: 32px; height: 32px; border-radius: 6px; }
+.footer-brand .brand-lockup { height: 36px; width: auto; }
 .footer-blurb { max-width: 520px; margin: 0 auto 18px; font-size: 0.9rem; }
 .footer-rights, .footer-made { font-size: 0.82rem; margin-top: 4px; }
 
@@ -527,7 +552,7 @@ a { color: inherit; text-decoration: none; }
     padding: 20px 24px;
     gap: 16px;
     display: none;
-    border-bottom: 1px solid rgba(201,166,107,0.25);
+    border-bottom: 1px solid rgba(195,154,69,0.25);
   }
   .main-nav.open { display: flex; }
   .nav-toggle { display: flex; }

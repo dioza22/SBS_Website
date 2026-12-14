@@ -1,17 +1,16 @@
 # Siramine Business Services — Website
 
-A professional, bilingual (French/English) static website for **Siramine Business Services (S.B.S.)**, a Dakar-based sole proprietorship led by Mamadou Sadio.
+A professional, bilingual (French/English) static website for **Siramine Business Services (SBS)**, a Dakar-based sole proprietorship led by Mamadou Sadio.
 
 ## Structure
 
 ```
 SiramineBusinessServices/
 ├── index.html          # All page content and sections
-├── css/style.css        # Styling (navy/gold brand palette)
+├── css/style.css        # Styling (official SBS palette: Émeraude, Ivoire, Or, Onyx)
 ├── js/main.js            # FR/EN language toggle, mobile nav
 ├── assets/
-│   ├── logo-mark.svg     # Compact "SBS" emblem (header/footer/favicon)
-│   └── logo-full.svg     # Full lockup, recreated from the provided logo
+│   └── brand/            # Official logo files from the SBS Brand Kit (lockup, icon, monogram)
 └── README.md
 ```
 
@@ -38,13 +37,16 @@ A `siramine-website` entry has also been added to `.claude/launch.json` for prev
 
 ## Customizing
 
-- **Colors/fonts**: CSS variables at the top of `css/style.css` (`--navy`, `--gold`, etc.)
+- **Brand**: the SBS Brand Kit (guidelines v1.0, Sept. 2026) is the source of truth.
+  Brand tokens (`--emeraude`, `--ivoire`, `--or`, `--or-fonce`, `--onyx`, …) and fonts
+  (Sora for titles, Manrope for text) sit at the top of `css/style.css`; the older
+  `--navy` / `--gold` names are kept only as aliases of the new tokens.
 - **Copy (FR/EN)**: all text lives in the `translations` object in `js/main.js` —
   edit both `fr` and `en` blocks to keep languages in sync
 - **Contact email**: currently set to `mamadou.sadio@outlook.com` — swap for a
   dedicated business address (e.g. `contact@siraminebusinessservices.com`) once you have one
-- **Logo**: `assets/logo-mark.svg` and `assets/logo-full.svg` are hand-recreated vector
-  versions of the brand mark — swap in your original logo file if you'd like pixel-exact branding
+- **Logo**: use only the official files in `assets/brand/` (copied from the SBS Brand Kit);
+  never redraw or recolour them. The navy/gold "La Route" logo is retired.
 
 ## Deploying
 
