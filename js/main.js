@@ -3,8 +3,8 @@
 
   var translations = {
     fr: {
-      meta_title: "Siramine Business Services (S.B.S.) — Commerce, Logistique & Investissement à Dakar",
-      meta_desc: "Siramine Business Services (S.B.S.) — commerce général, import/export, transport routier, logistique, partenariat d'investissement et restauration. Basée à Dakar, Sénégal.",
+      meta_title: "Siramine Business Services (SBS) — Commerce, Logistique & Investissement à Dakar",
+      meta_desc: "Siramine Business Services (SBS) — commerce général, import/export, transport routier, logistique, partenariat d'investissement et restauration. Basée à Dakar, Sénégal.",
       skip_link: "Aller au contenu",
       nav_about: "À propos",
       nav_services: "Services",
@@ -13,7 +13,7 @@
       nav_contact: "Contact",
       nav_cta: "Nous contacter",
 
-      hero_kicker: "DAKAR · SÉNÉGAL",
+      hero_kicker: "VOS AFFAIRES AVANCENT.",
       hero_title: "Votre partenaire de confiance pour le commerce, la logistique & l'investissement",
       hero_subtitle: "Siramine Business Services accompagne entreprises et particuliers dans le commerce général, l'import-export, le transport, la logistique, l'investissement et la restauration — avec rigueur et proximité.",
       hero_cta_primary: "Découvrir nos services",
@@ -26,7 +26,7 @@
 
       about_kicker: "À propos de nous",
       about_title: "Une entreprise sénégalaise, bâtie sur la confiance",
-      about_body_1: "Fondée par Mamadou Sadio et immatriculée à Dakar, Siramine Business Services (S.B.S.) est née d'une conviction simple : le commerce, la logistique et l'investissement méritent des partenaires fiables, réactifs et proches du terrain.",
+      about_body_1: "Fondée par Mamadou Sadio et immatriculée à Dakar, Siramine Business Services (SBS) est née d'une conviction simple : le commerce, la logistique et l'investissement méritent des partenaires fiables, réactifs et proches du terrain.",
       about_body_2: "Du commerce général à l'import-export, en passant par le transport routier, la logistique transit et la restauration, nous construisons une offre intégrée pour accompagner nos clients à chaque étape de leur activité — et nous investissons déjà dans les solutions technologiques de demain.",
       about_founder_label: "Gérant",
 
@@ -103,8 +103,8 @@
     },
 
     en: {
-      meta_title: "Siramine Business Services (S.B.S.) — Trade, Logistics & Investment in Dakar",
-      meta_desc: "Siramine Business Services (S.B.S.) — general trade, import/export, road transport, logistics, investment partnership and hospitality. Based in Dakar, Senegal.",
+      meta_title: "Siramine Business Services (SBS) — Trade, Logistics & Investment in Dakar",
+      meta_desc: "Siramine Business Services (SBS) — general trade, import/export, road transport, logistics, investment partnership and hospitality. Based in Dakar, Senegal.",
       skip_link: "Skip to content",
       nav_about: "About",
       nav_services: "Services",
@@ -113,7 +113,7 @@
       nav_contact: "Contact",
       nav_cta: "Contact Us",
 
-      hero_kicker: "DAKAR · SENEGAL",
+      hero_kicker: "VOS AFFAIRES AVANCENT.",
       hero_title: "Your trusted partner for trade, logistics & investment",
       hero_subtitle: "Siramine Business Services supports businesses and individuals across general trade, import-export, transport, logistics, investment and hospitality — with rigor and a personal touch.",
       hero_cta_primary: "Explore our services",
@@ -126,7 +126,7 @@
 
       about_kicker: "About us",
       about_title: "A Senegalese company, built on trust",
-      about_body_1: "Founded by Mamadou Sadio and registered in Dakar, Siramine Business Services (S.B.S.) was built on a simple conviction: trade, logistics and investment deserve partners who are reliable, responsive, and close to the ground.",
+      about_body_1: "Founded by Mamadou Sadio and registered in Dakar, Siramine Business Services (SBS) was built on a simple conviction: trade, logistics and investment deserve partners who are reliable, responsive, and close to the ground.",
       about_body_2: "From general trade to import-export, road transport, logistics transit and hospitality, we're building an integrated offer to support our clients at every stage of their business — and we're already investing in tomorrow's technology solutions.",
       about_founder_label: "Managing Director",
 
