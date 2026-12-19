@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siraminebusiness.com/sitemap.xml

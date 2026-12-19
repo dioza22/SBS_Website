@@ -1,0 +1,12 @@
+{
+  "name": "sbs-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Siramine Business Services — static marketing site",
+  "scripts": {
+    "start": "serve -s . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "14.2.8"
+  }
+}
